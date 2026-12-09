@@ -87,3 +87,6 @@ h3 { font-family: Inter, sans-serif; font-size: 16px; text-transform: uppercase;
   .brand { font-size: 15px; }
   .timeline li { grid-template-columns: 1fr; gap: 2px; }
 }
+
+.plinks { margin: 6px 0 0; font-family: Inter, sans-serif; font-size: 14px; }
+.plinks a { margin-right: 14px; color: var(--accent); }
